@@ -33,7 +33,7 @@ Somos um estúdio de design e tech criativo. Fazemos ferramentas e plataformas p
 Acreditamos que a criatividade e a arte crescem quando mais gente tem acesso a boas ferramentas e a um bom repertório. Por isso tudo o que lançamos é **gratuito**: sem assinatura, sem anúncio e sem venda de dados. O que nos move é melhorar o dia a dia de quem trabalha com design e democratizar o fazer criativo.
 
 > [!NOTE]
-> Cada projeto tem marca e página próprias. Aqui você encontra o estúdio e o caminho para cada um deles.
+> Cada projeto tem página própria. Os links estão em Projetos.
 
 ---
 
