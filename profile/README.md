@@ -65,4 +65,4 @@ Os nossos projetos são gratuitos e vão continuar sendo. Não há plano pago, r
 
 ---
 
-<sub>Bingzhan Studio® · os projetos seguem o nosso [Código de Conduta](https://github.com/bingzhanstudios/.github/blob/main/CODE_OF_CONDUCT.md).</sub>
+<sub>Bingzhan Studio®, os projetos seguem o nosso [Código de Conduta](https://github.com/bingzhanstudios/.github/blob/main/CODE_OF_CONDUCT.md).</sub>
