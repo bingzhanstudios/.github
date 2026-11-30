@@ -1,7 +1,5 @@
 Estúdio brasileiro criativo de design e softwares.
 
-<!-- ATENÇÃO: a visão abaixo diz "Criamos softwares 100% open source". O código já está sob a GPL-3.0 e os textos do repositório público já dizem isso, mas o repositório do código (bingzhanstudios/SFL-Creatives) ainda é privado. Tornar o SFL-Creatives público antes de publicar este README, e então apagar este comentário. -->
-
 ## Nossa visão
 
 Enxergamos o software criativo como infraestrutura pública para a expressão humana, e não como um privilégio corporativo.
