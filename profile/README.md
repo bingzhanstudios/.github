@@ -41,14 +41,14 @@ Acreditamos que a criatividade e a arte crescem quando mais gente tem acesso a b
 
 | Projeto | O que é | Equipe |
 | :--- | :--- | :--- |
-| **[Safelayer Creatives](https://github.com/sfl-creatives)** | Suíte gratuita e de código aberto para criativos: Safelayer Cut (vídeo), Stroke (imagem), Motion e Mark (brand kit). Sem assinatura, mantida por doações. | AUREA Studio |
+| **[Safelayer Creatives©](https://github.com/sfl-creatives)** | Suíte gratuita e de código aberto para criativos: Safelayer Cut (vídeo), Stroke (imagem), Motion e Mark (brand kit). Sem assinatura, mantida por doações. | AUREA Studio |
 | **[lutie](https://github.com/bingzhanstudios/lutie)** | Acervo digital, público e colaborativo de design gráfico, começando por embalagens, com curadoria assinada: um lugar para mostrar os projetos de quem é do meio criativo. Qualquer pessoa pode enviar peças. | Renato Sousa, Cauan e Nicole (estudantes da UFPB) |
 
 ---
 
 ## Participe
 
-* [Baixe a Safelayer Creatives](https://github.com/bingzhanstudios/effects-dae-atualizacoes/releases/latest), para Windows e Linux (Mac em teste)
+* [Baixe a Safelayer Creatives©](https://github.com/bingzhanstudios/effects-dae-atualizacoes/releases/latest), para Windows e Linux (Mac em teste)
 * [Visite a lutie](https://acervo-de-embalagens.vercel.app/) e envie as suas peças
 * [Acompanhe a Bingzhan no X](https://x.com/bingzhan_studio) e [entre no nosso Discord](https://discord.gg/R69DXahGr)
 
