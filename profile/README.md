@@ -26,6 +26,7 @@ Nossa atuação se sustenta em três pilares:
 | Projeto | O que é | Equipe |
 | :--- | :--- | :--- |
 | **[Safelayer Creatives](https://github.com/bingzhanstudios/effects-dae-atualizacoes/releases/latest)** | Suíte gratuita para criativos: Safelayer Cut (vídeo), Stroke (imagem), Motion e Mark (brand kit). Sem assinatura, mantida por doações, sem marca d'água e sem coletar seus dados. | AUREA Studio |
+| **[lutie](https://acervo-de-embalagens.vercel.app/)** | Acervo digital, público e colaborativo de design gráfico, começando por embalagens, com curadoria assinada: um lugar para mostrar os projetos de quem é do meio criativo. Qualquer pessoa pode enviar peças. | Renato Sousa, Cauan e Nicole (estudantes da UFPB) |
 
 ## Apoie os projetos
 
