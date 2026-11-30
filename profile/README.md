@@ -48,7 +48,7 @@ Acreditamos que a criatividade e a arte crescem quando mais gente tem acesso a b
 
 ## Participe
 
-* [Baixe a Safelayer Creatives©](https://github.com/sfl-creatives/effects-dae-atualizacoes/releases/latest), para Windows e Linux (Mac em teste)
+* [Baixe a Safelayer Creatives©](https://github.com/sfl-creatives/atualizacoes/releases/latest), para Windows e Linux (Mac em teste)
 * [Visite a lutie](https://acervo-de-embalagens.vercel.app/) e envie as suas peças
 * [Acompanhe a Bingzhan no X](https://x.com/bingzhan_studio) e [entre no nosso Discord](https://discord.gg/R69DXahGr)
 
