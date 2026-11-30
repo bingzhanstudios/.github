@@ -1,6 +1,6 @@
 # Código de Conduta
 
-Vale para todos os repositórios, issues, discussões e canais da Bingzhan Studios e do Aurea Sub Studio.
+Vale para todos os repositórios, issues, discussões e canais da Bingzhan Studio® e da AUREA Studio.
 
 ## O que esperamos
 
