@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/bingzhanstudios/.github/main/images/bingzhan-banner.png" alt="Bingzhan Studio®" width="100%">
+  <img src="https://i.imgur.com/9Sf7nGt.png" alt="Bingzhan Studio®" width="100%">
 </p>
 
 <p align="center">
